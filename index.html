@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios Css</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Ejercicio 1: Selectores de descendencia</h1>
+    
+    <div class="contenedor-ejem1">
+        <p>Mi Tia Clementina</p>
+        <p>Salio al mercado con un zapato verde <span>y el otro colorado</span>.</p>
+        
+        <div class="subcontenedor">
+            <p>Hola don Pepito, Hola don Jose</p>
+        </div>
+    </div>
+
+    <p>Paso usted ya por casa?. Por su casa yo pase</p>
+
+     <h2>Ejercicio 2: Selectores de hijos directos</h2>
+    <div class="contenedor-ejem2">
+        <p>Este es un párrafo hijo directo de .contenedor, ejemplo <br>
+         yo soy hijo directo de mi padre, mas no de mi abuelo</p>
+
+        <div class="subcontenedor">
+            <p>Este párrafo está dentro de .subcontenedor, por ende es "nieto" <br>
+            de contenedor, como lo soy yo de mi abuelo</p>
+        </div>
+
+        <p>Otro párrafo hijo directo de .contenedor, a la criollita, un tio</p>
+    </div>
+
+    <h2>Ejercicio 3: Selectores de hermano adyacente</h2>
+
+    <p>Este párrafo es el hermano adyacente del titulo h2, vendria a <br>
+        ser el hermano del medio</p>
+    <p>Este párrafo ya no recibe el estilo porque no es hermano adyacente inmediato, o sea <br>
+    es el hermano numero 3, el menor</p>
+</body>
+</html>
